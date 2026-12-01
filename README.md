@@ -207,7 +207,7 @@
 |---|---|---|
 | [DiceBear](https://www.dicebear.com/) | 30+ avatar styles from any text seed | 🟣 |
 | [Boring Avatars](https://boringavatars.com/) | Abstract avatars from names | 🟢 |
-| [Notion Avatar Maker](https://notion-avatar.vercel.app/) | Notion-style hand-drawn avatars | 🟢 |
+| [Notion Avatar Maker](https://github.com/Mayandev/notion-avatar) | Notion-style hand-drawn avatars; CC0 asset pack in the repo (hosted site is offline, run it locally) | 🟢 |
 | [Avataaars Generator](https://getavataaars.com/) | Cartoon avatars | 🟢 |
 | [This Person Does Not Exist](https://thispersondoesnotexist.com/) | AI faces for placeholder profiles | 🔵 |
 | [Pravatar](https://pravatar.cc/) | Placeholder avatar photos by URL | 🔵 |
