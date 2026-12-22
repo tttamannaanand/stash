@@ -2,7 +2,7 @@
 
 # 🍓 STASH
 
-**398 free design resources for UI/UX designers. Icons, animations, overlays, PNGs, pixel art, 3D, fonts, mockups, sounds and tools. 100% free.**
+**395 free design resources for UI/UX designers. Icons, animations, overlays, PNGs, pixel art, 3D, fonts, mockups, sounds and tools. 100% free.**
 
 `[ PRESS START ]`
 
@@ -143,9 +143,7 @@
 | [Lukasz Adam](https://lukaszadam.com/illustrations) | Free illustrations and icons | 🟢 |
 | [Absurd Design](https://absurd.design/) | Surreal illustrations; some free | 🟡 |
 | [Ouch! by Icons8](https://icons8.com/illustrations) | Big illustration library; free with credit | 🟡 |
-| [Glaze](https://www.glazestock.com/) | Hand-made illustrations | 🟢 |
 | [Delesign](https://delesign.com/free-designs/graphics) | Free illustration sets | 🟢 |
-| [Reshot](https://www.reshot.com/) | Free icons and illustrations | 🟢 |
 | [Smithsonian Open Access](https://www.si.edu/openaccess) | Millions of public-domain images | 🟢 |
 
 ## 🧊 3D assets
@@ -547,7 +545,6 @@
 | [Glassmorphism generator](https://hype4.academy/tools/glassmorphism-generator) | Frosted glass CSS | 🔵 |
 | [Shadow Palette Generator](https://www.joshwcomeau.com/shadow-palette/) | Realistic layered shadows | 🔵 |
 | [Fancy Border Radius](https://9elements.github.io/fancy-border-radius/) | Organic CSS shapes | 🔵 |
-| [Get Scribbles](https://www.getscribbles.com/) | Hand-drawn arrows and squiggles | 🟢 |
 | [sssquiggly](https://www.fffuel.co/sssquiggly/) | Squiggly lines | 🔵 |
 | [Google Font to SVG Path](https://danmarshall.github.io/google-font-to-svg-path/) | Turn text into SVG paths | 🔵 |
 | [QR Code Generator (open)](https://qr.io/) | QR codes | 🔵 |
