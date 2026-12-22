@@ -2,7 +2,7 @@
 
 # 🍓 STASH
 
-**398 free design resources for UI/UX designers. Icons, animations, overlays, PNGs, pixel art, 3D, fonts, mockups, sounds and tools. 100% free.**
+**399 free design resources for UI/UX designers. Icons, animations, overlays, PNGs, pixel art, 3D, fonts, mockups, sounds and tools. 100% free.**
 
 `[ PRESS START ]`
 
@@ -338,6 +338,7 @@
 | [Hover.css](https://ianlunn.github.io/Hover/) | Hover effects in CSS | 🟢 |
 | [Hamburgers](https://jonsuh.com/hamburgers/) | Animated menu icons | 🟢 |
 | [Vanta.js](https://www.vantajs.com/) | Animated 3D website backgrounds | 🟢 |
+| [WebGPU storm clouds](https://github.com/anriku-ventures/webgpu-storm-clouds) | Read the shaders and compare WebGPU frame times with and without lightning | 🔵 |
 | [particles.js / tsParticles](https://particles.js.org/) | Particle backgrounds | 🟢 |
 
 ## 🎥 Stock video
